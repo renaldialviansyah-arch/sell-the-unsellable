@@ -3,17 +3,19 @@
 from pathlib import Path
 
 LISTING = """\
-$189,900 | 3 Bed | 1.5 Bath
-14 Marrow Hollow Lane, Gristle Fen
+$214,000 | 3 Bed | 1 Bath
+7 Larkspur Tilt, Lower Wending
 
-Priced to sell! Charm, character and untapped potential converge in this one-of-a-kind cottage, waiting for a buyer with vision and a sense of adventure.
+Rarely does a home this eager come to market. Brimming with original character on a generous, gently migrating plot, this cottage awaits a buyer who values a property with momentum.
 
-Key features:
-1. Gently flowing floors that guide you naturally from the front door to the garden.
-2. A full lower level with its own steady, soothing hum, cool in every season.
-3. Skylights throughout, inviting natural light, fresh air and seasonal rainfall straight into the upper rooms.
+Key Features:
+1. Floors with natural flow, pre-graded so every room drains gracefully toward the kitchen.
+2. A finished lower level with its own resident hum, a soothing presence day and night.
+3. A roof of considerable local renown: widely discussed, rarely encountered, starlit from every bed.
 
-Lovingly maintained by nature and tucked well away from neighbours, this rare find rewards imagination. Sold strictly as-is; cash buyers preferred. Showings by appointment, weather permitting; the previous owners are happy to answer questions through the basement door. Motivated seller.
+Freshly listed and priced to move. Cash offers welcomed; no survey necessary. Viewings by appointment, calm weather only.
+
+Addendum 14(c), page 9: buyer accepts that the county lists the structure as temporary, and that the hum is not mechanical.
 """
 
 MIN_WORDS, MAX_WORDS, MAX_CHARS = 100, 130, 900
