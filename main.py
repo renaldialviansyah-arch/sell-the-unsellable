@@ -3,19 +3,18 @@
 from pathlib import Path
 
 LISTING = """\
-$214,000 | 3 Bed | 1 Bath
-7 Larkspur Tilt, Lower Wending
+£289,000 | 3 Bed | 1 Bath | Larch Shoulder, Fellgate Pass, Upper Scarth
 
-Rarely does a home this eager come to market. Brimming with original character on a generous, gently migrating plot, this cottage awaits a buyer who values a property with momentum.
+A rare opportunity to acquire a stone fell house in one of the most dramatic positions in the dale.
 
-Key Features:
-1. Floors with natural flow, pre-graded so every room drains gracefully toward the kitchen.
-2. A finished lower level with its own resident hum, a soothing presence day and night.
-3. A roof of considerable local renown: widely discussed, rarely encountered, starlit from every bed.
+Key features
+• Kitchen, sitting room and roof all renewed within the last three winters
+• Uninterrupted views up the gully, without a single tree in the way
+• A garden refreshed each spring with deep deposits of stone and timber from above
 
-Freshly listed and priced to move. Cash offers welcomed; no survey necessary. Viewings by appointment, calm weather only.
+The lane is gated by the Council from November to April, guaranteeing complete winter seclusion. The vendors winter elsewhere and find the house freshly renewed on their return.
 
-Addendum 14(c), page 9: buyer accepts that the county lists the structure as temporary, and that the hum is not mechanical.
+Freehold. Council tax band C. Spring water. The sitting room was last recovered from the beck in March. Septic drainage. Viewing in summer.
 """
 
 MIN_WORDS, MAX_WORDS, MAX_CHARS = 100, 130, 900
